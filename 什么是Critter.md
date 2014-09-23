@@ -1,0 +1,1 @@
+Critter是一个连接器，它使用ogre的代码将nxogre的代码绑定到ogre上，从而使ogre能够使用物理引擎。
