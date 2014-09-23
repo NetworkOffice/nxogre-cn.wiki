@@ -1,11 +1,11 @@
 # NXOGRE官方教程（中文版）主页
 NXOGRE官方原版英文教程[https://github.com/betajaen/nxogre/wiki](https://github.com/betajaen/nxogre/wiki)
 ## 序言
-<li> [中文版序言](https://github.com/NetworkOffice/nxogre-cn/wiki//中文版序言)</li>
+<li> [中文版序言](https://github.com/NetworkOffice/nxogre-cn/wiki/中文版序言)</li>
 ## NxOgre基础知识
-<li> [什么是NxOgre](https://github.com/NetworkOffice/nxogre-cn/wiki//什么是NxOgre)</li>
-<li> [经常问到的问题](https://github.com/NetworkOffice/nxogre-cn/wiki//经常问到的问题)</li>
-<li> [支持的功能](https://github.com/NetworkOffice/nxogre-cn/wiki//支持的功能)</li>
+<li> [什么是NxOgre](https://github.com/NetworkOffice/nxogre-cn/wiki/什么是NxOgre)</li>
+<li> [经常问到的问题](https://github.com/NetworkOffice/nxogre-cn/wiki/经常问到的问题)</li>
+<li> [支持的功能](https://github.com/NetworkOffice/nxogre-cn/wiki/支持的功能)</li>
 ## 设置和安装
 ### PhysX
 <li> [安装physx系统软件](https://github.com/NetworkOffice/nxogre-cn/wiki//安装physx系统软件)</li>
