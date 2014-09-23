@@ -22,5 +22,6 @@ NXOGRE官方原版英文教程[https://github.com/betajaen/nxogre/wiki](https://
 ## 向导和教程
 ## 拓展媒体和工具
 ## 支持
+<li> [NxOgre论坛板块](http://www.ogre3d.org/addonforums/viewforum.php?f=6)</li>
 ## 开发
 ### 版本
