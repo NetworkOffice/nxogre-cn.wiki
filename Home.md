@@ -1,11 +1,24 @@
 # NXOGRE官方教程（中文版）主页
 NXOGRE官方原版英文教程[https://github.com/betajaen/nxogre/wiki](https://github.com/betajaen/nxogre/wiki)
+## 序言
+<li> [中文版序言](https://github.com/NetworkOffice/nxogre-cn/wiki//中文版序言)</li>
 ## NxOgre基础知识
 <li> [什么是NxOgre](https://github.com/NetworkOffice/nxogre-cn/wiki//什么是NxOgre)</li>
+<li> [经常问到的问题](https://github.com/NetworkOffice/nxogre-cn/wiki//经常问到的问题)</li>
+<li> [支持的功能](https://github.com/NetworkOffice/nxogre-cn/wiki//支持的功能)</li>
 ## 设置和安装
 ### PhysX
+<li> [安装physx系统软件](https://github.com/NetworkOffice/nxogre-cn/wiki//安装physx系统软件)</li>
+<li> [安装physx软件开发包](https://github.com/NetworkOffice/nxogre-cn/wiki//安装physx软件开发包)</li>
+<li> [为physx软件开发包创建环境变量](https://github.com/NetworkOffice/nxogre-cn/wiki//为physx软件开发包创建环境变量)</li>
 ### NxOgre
+<li> [从Git编译NxOgre](https://github.com/NetworkOffice/nxogre-cn/wiki//从Git编译NxOgre)</li>
+<li> [为特殊需要设置NxOgre](https://github.com/NetworkOffice/nxogre-cn/wiki//为特殊需要设置NxOgre)</li>
+<li> [如何连接到NxOgre并且包含NxOgre](https://github.com/NetworkOffice/nxogre-cn/wiki//链接到NxOgre)</li>
 ### 在Ogre里使用NxOgre
+<li> [什么是Critter](https://github.com/NetworkOffice/nxogre-cn/wiki//什么是Critter)</li>
+<li> [为使用Critter准备Ogre](https://github.com/NetworkOffice/nxogre-cn/wiki//为使用Critter准备Ogre)</li>
+<li> [编译Critter](https://github.com/NetworkOffice/nxogre-cn/wiki//编译Critter)</li>
 ## 向导和教程
 ## 拓展媒体和工具
 ## 支持
