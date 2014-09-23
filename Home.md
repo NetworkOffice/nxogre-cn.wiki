@@ -30,7 +30,7 @@ NXOGRE官方原版英文教程[https://github.com/betajaen/nxogre/wiki](https://
 <li>[xm](https://github.com/NetworkOffice/nxogre-cn/wiki/xm)——`.xm`文件格式介绍</li>
 <li>[Flour](https://github.com/NetworkOffice/nxogre-cn/wiki/Flour)——提供给艺术家的工具</li>
 <li>[Flower Exporters](https://github.com/NetworkOffice/nxogre-cn/wiki/Exporters)——Flower格式导出工具</li>
-## 支持
+## 技术支持
 <li> [NxOgre讨论区](http://www.ogre3d.org/addonforums/viewforum.php?f=6)</li>
 ## 开发
 ### 版本
