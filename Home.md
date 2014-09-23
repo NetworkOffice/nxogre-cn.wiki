@@ -20,6 +20,7 @@ NXOGRE官方原版英文教程[https://github.com/betajaen/nxogre/wiki](https://
 <li> [为使用Critter准备Ogre](https://github.com/NetworkOffice/nxogre-cn/wiki//为使用Critter准备Ogre)</li>
 <li> [编译Critter](https://github.com/NetworkOffice/nxogre-cn/wiki//编译Critter)</li>
 ## 向导和教程
+<li> [NxOgre教程](https://github.com/NetworkOffice/nxogre-cn/wiki//NxOgre教程)</li>
 ## 拓展媒体和工具
 ## 支持
 <li> [NxOgre论坛板块](http://www.ogre3d.org/addonforums/viewforum.php?f=6)</li>
