@@ -1,0 +1,43 @@
+|_. PhysX Feature |_. Minimum version |_. Notes |
+| NxPhysicsSDK | 1.0 | |
+| Scenes | 1.0 | |
+| GPU/PPU Hardware Support | 1.0 | |
+| Compartments | 1.5 | |
+| PhysX Remote Debugger | 1.0 | |
+| Visual Debugger | 1.0 | Visualisation is provided by RenderSystem but NxOgre exposes the API |
+| Memory Management | 1.5 | See @NxOgre::GC@ namespace |
+| Dynamic NxActors | 1.0 | Known as Actors, visualised by Render System (Bodies) |
+| NxActors with NX_BF_KINEMATIC flag | 1.0 | Known as KinematicActors, visualised by Render System (KinematicBodies) |
+| Static NxActors | 1.0 | Known as StaticGeometries |
+| NxActors with shapes with trigger flags | 1.0 | Known as Volumes |
+| NxBoxShape/NxBoxShapeDescription | 1.0 |  Known as Box/BoxDescription |
+| NxCapsuleShape/NxCapsuleShapeDescription | 1.0 |  Known as Capsule/CapsuleDescription |
+| NxSphereShape/NxSphereShapeDescription | 1.0 |  Known as Sphere/SphereDescription |
+| NxPlaneShape/NxPlaneShapeDescription | 1.0 |  Known as PlaneGeometry/PlaneGeometryDescription, can only be attached to StaticGeometries |
+| NxConvexShape/NxConvexShapeDescription | 1.0 |  Known as Convex/ConvexDescription |
+| NxTriangleMeshShape/NxTriangleMeshDescription | 1.0 | Known as TriangleGeometry/TriangleGeometryDescription, can only be attached to StaticGeometries |
+| NxHeightFieldShape/NxHeightFieldShapeDescription | 1.0 | Known as HeightFieldGeometry/HeightFieldGeometryDescription, can only be attached to StaticGeometries |
+| External Resources | 1.0 | Supported through ResourceSystem and can be extended via the Protocol/Resource classes |
+| Text based file format for meshes | 1.6 | Known as [[Flower]]. |
+| Cooking | 1.0 | Via ManualMesh, or MeshData classes. [[Flour]] for offline use |
+| NxConvexMesh | 1.0 | As Mesh class, loaded/saved through [[NXS]] fileformat |
+| NxTriangleMesh | 1.0 | As Mesh class, loaded/saved through [[NXS]] fileformat |
+| CCD Skeleton Meshes | 1.0 | As Mesh class, loaded/saved through [[xm]] fileformat |
+| Heightfields | 1.0 | As Heightfield class, loaded/saved through [[xm]] fileformat |
+| Cloth | 1.5 | Cloth can be saved through [[NXS]] fileformat, extra data such as texture coordinates can be saved as well[1]. |
+| SoftBodies| x | Partially written and untested |
+| Character Controllers | 1.7 | Must be enabled via the @NxOgreHasCharacterController@ option. |
+| Fluids | 1.5 | |
+| ForceFields | 1.5 | |
+| FixedJoint | 1.0 | |
+| RevoluteJoint | 1.0 | |
+| SphericalJoint | 1.0 | |
+| D6Joint| 1.5 | Other types of joints can be implemented through this one|
+| NxVec3 | 1.0 | As Vec3 |
+| NxQuat | 1.0 | As Quat |
+| NxMat33 | 1.0 | As Matrix33 |
+| NxMat34 | 1.0 | As Matrix34 |
+
+
+
+fn1. Texture Coordinates are saved at the end of the file, other PhysX applications will not be automatically be able to read them, but the cloth data can be read fully.
