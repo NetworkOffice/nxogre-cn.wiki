@@ -1,4 +1,4 @@
-|_. PhysX Feature |_. Minimum version |_. Notes |
+|_. Physx功能 |_. 最低版本 |_. 描述 |
 | NxPhysicsSDK | 1.0 | |
 | Scenes | 1.0 | |
 | GPU/PPU Hardware Support | 1.0 | |
