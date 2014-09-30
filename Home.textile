@@ -1,0 +1,61 @@
+h1. NXOGRE官方教程（中文版）主页
+
+NXOGRE官方原版英文教程[[https://github.com/betajaen/nxogre/wiki|https://github.com/betajaen/nxogre/wiki]]
+
+h2. 序言
+
+<li> [中文版序言](https://github.com/NetworkOffice/nxogre-cn/wiki/中文版序言)</li>
+h2. NxOgre基础知识
+
+* [[什么是NxOgre|什么是NxOgre]]
+* [[经常问到的问题|经常问到的问题]]
+* [[支持的功能|支持的功能]]
+
+h2. 设置和安装
+
+h3. PhysX
+
+* [[安装physx系统软件|安装physx系统软件]]
+* [[安装physx软件开发包|安装physx软件开发包]]
+* [[为physx软件开发包创建环境变量|为physx软件开发包创建环境变量]]
+
+h3. NxOgre
+
+* [[从Git编译NxOgre|从Git编译NxOgre]]
+* [[为特殊需要设置NxOgre|为特殊需要设置NxOgre]]
+* [[如何连接到NxOgre并且包含NxOgre|链接到NxOgre]]
+
+h3. 在Ogre里使用NxOgre
+
+* [[什么是Critter|什么是Critter]]
+* [[为使用Critter准备Ogre|为使用Critter准备Ogre]]
+* [[编译Critter|编译Critter]]
+
+h2. 向导和教程
+
+* [[NxOgre教程|NxOgre教程]]
+* [[术语|术语]]
+* [[使用NxOgre和Ogre设置一个新工程|使用NxOgre和Ogre设置一个新工程]]
+
+h2. 拓展媒体和工具
+
+* [[Physx与NxOgre的模型种类和文件格式的介绍|Physx与NxOgre的模型种类和文件格式的介绍]]
+* [[Flower|Flower]]——`.flower`文件格式介绍
+* [[NXS|NXS]]——`.nxs`文件格式介绍
+* [[xm|xm]]——`.xm`文件格式介绍
+* [[Flour|Flour]]——提供给艺术家的工具
+* [[Flower Exporters|Exporters]]——Flower格式导出工具
+
+h2. 技术支持
+
+* [[NxOgre讨论区|http://www.ogre3d.org/addonforums/viewforum.php?f=6]]
+
+h2. 开发
+
+h3. 版本
+
+* 1.0.X [[Bleeding(已淘汰)|Bleeding]]
+* 1.5.X [[Bloody Mess(已淘汰)|Bloody-Mess]]
+* 1.6.X [[Detritus(稳定版/当前版本)|Detritus]]
+* 1.7.x [[Buggy Swires(正在开发中)|Buggy-Swires]]
+* 1.8.x [[Angua(计划在未来开发)|Angua]]
