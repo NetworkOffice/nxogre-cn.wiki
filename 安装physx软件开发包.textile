@@ -1,0 +1,17 @@
+h1. 安装physx软件开发包
+
+不像physx系统软件，physx软件开发包只被直接使用你的NxOgre和Physx工程的人所用到。美工人员和用户不需要它，但是程序员需要。
+
+如果你是一个资深Physx开发者并且拥有一个商业授权，你也许需要跳过此步并且遵循英伟达公司的教程。
+
+当你开始安装sdk之前确信你获得了与NxOgre正确的版本。当前的sdk版本是2.8.4并且兼容Detritus和BuggySwires两个版本。
+
+虽然这个教程是windows的用户写的，但是对于linux来说安装步骤也是一样的。
+
+# Physx软件开发包可以在[[英伟达公司的PhysxSDK下载网站|http://developer.nvidia.com/object/physx_downloads.html]]上找到，注册和下载的方法也能在这个页面上找到。
+# 找到PhysxSDK的下载目录并且运行。
+# 当安装Physx SDK的时候，安装程序会询问你安装的位置，我强烈建议不要安装到 @c:\Program Files@ 而是安装到与Ogre和NxOgre同一级的父目录， @c:\dev\@ 就是一个不错的选择。
+# 安装
+# 通过运行Physx的实例以便测试Physx是否能够正常运行，例如， @开始，所有程序， NVIDIA Corporation，PhysX SDK x.y.z，Samples, Executables, SampleForceField@
+
+你已经完成了Physx SDK的安装，你或许想要移动到[[创建一个环境变量|为Physx创建一个环境变量]]然后到[[从Git仓库编译NxOgre|]]
