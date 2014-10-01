@@ -43,7 +43,7 @@ h2. 拓展媒体和工具
 * [[Flower|Flower]]——`.flower`文件格式介绍
 * [[NXS|NXS]]——`.nxs`文件格式介绍
 * [[xm|xm]]——`.xm`文件格式介绍
-* [[Flour|Flour]]——提供给艺术家的工具
+* [[Flour|Flour]]——提供给美工人员的工具
 * [[Flower Exporters|Exporters]]——Flower格式导出工具
 
 h2. 技术支持
