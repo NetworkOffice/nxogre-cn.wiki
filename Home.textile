@@ -21,7 +21,7 @@ h3. PhysX
 
 h3. NxOgre
 
-* [[从Git编译NxOgre|从Git编译NxOgre]]
+* [[从Git仓库编译NxOgre|从Git仓库编译NxOgre]]
 * [[为特殊需要设置NxOgre|为特殊需要设置NxOgre]]
 * [[如何连接到NxOgre并且包含NxOgre|链接到NxOgre]]
 
