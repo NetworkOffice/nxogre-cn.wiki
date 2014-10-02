@@ -4,7 +4,8 @@ NXOGRE官方原版英文教程[[https://github.com/betajaen/nxogre/wiki|https://
 
 h2. 序言
 
-<li> [中文版序言](https://github.com/NetworkOffice/nxogre-cn/wiki/中文版序言)</li>
+[[中文版序言|]]
+
 h2. NxOgre基础知识
 
 * [[什么是NxOgre|什么是NxOgre]]
