@@ -1,6 +1,5 @@
 h1. NxOgre教程
 
-The NxOgre tutorials are based of the lessons given by the PhysX SDK. These tutorials use the Ogre3D graphics engine using Critter as the rendersystem, if your using a different 3D library it is still worth reading them as much if it will still apply.
 NxOgre的教程基于Physx SDK里面的课程。这些教程使用Ogre3D图形引擎，使用critter作为渲染系统，如果你正在使用的不同于ogre3D的3D库仍然值得看一看这些教程如果将会应用到这个3D库的话
 
 * [[编译并且运行|编译NxOgre教程]]
