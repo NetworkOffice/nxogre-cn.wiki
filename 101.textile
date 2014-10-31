@@ -14,11 +14,11 @@ h2. Part 1 - Initialising NxOgre and PhysX.
 
 In any application using NxOgre you will need to initialise PhysX and NxOgre, this is both achieved by creating the NxOgre World class. This is the master class, and a singleton - so there can be only one at a time.
 
-World* mWorld = World::destroyWorld();
+@World* mWorld = World::destroyWorld();@
 
 Later on, we can destroy World (and the contents within):
 
-World::destroyWorld();
+@World::destroyWorld();@
 
 h2. Part 2 - Creating the Scene.
 
@@ -30,6 +30,8 @@ bc. NxOgre::SceneDescription scene_description;
     scene_description.mGravity = NxOgre::SceneDescription::MEAN_EARTH_GRAVITY;
     scene_description.mUseHardware = false;
     Scene* mScene = mWorld->createScene(scene_description);
+
+p. (按：经译者亲测，在新版本的Buggy Swiress里，MEAN_EARTH_GRAVITY并非SceneDescription的成员，而是Constants的成员，因此大家在使用时一定要注意)
 
 You'll find Descriptions throughout NxOgre, they can be used one and discarded or used many times. Descriptions automatically take on the default PhysX settings, these are given in the comment header for each member variable in a description, these are also found in the PhysX documentation.
 
