@@ -1,14 +1,14 @@
 |_. Physx功能 |_. 最低版本 |_. 描述 |
 | NxPhysicsSDK | 1.0 | |
-| Scenes | 1.0 | |
-| GPU/PPU Hardware Support | 1.0 | |
+| 场景| 1.0 | |
+| GPU/PPU硬件支持 | 1.0 | |
 | Compartments | 1.5 | |
-| PhysX Remote Debugger | 1.0 | |
-| Visual Debugger | 1.0 | Visualisation is provided by RenderSystem but NxOgre exposes the API |
-| Memory Management | 1.5 | See @NxOgre::GC@ namespace |
-| Dynamic NxActors | 1.0 | Known as Actors, visualised by Render System (Bodies) |
-| NxActors with NX_BF_KINEMATIC flag | 1.0 | Known as KinematicActors, visualised by Render System (KinematicBodies) |
-| Static NxActors | 1.0 | Known as StaticGeometries |
+| PhysX远程调试器 | 1.0 | |
+| 可视化调试器 | 1.0 | 可视化调试器是RenderSystem提供(Critter)的，但是NxOgre有API的接口 |
+| 内存管理 | 1.5 | 查看 @NxOgre::GC@ 命名空间 |
+| 动态NxActors | 1.0 | 就是Actors, 用RenderSystem显示(通过Bodies) |
+| NxActors有NX_BF_KINEMATIC标志 | 1.0 | 就是KinematicActors, 用RenderSystem显示(KinematicBodies) |
+| 静态NxActors | 1.0 | Known as StaticGeometries |
 | NxActors with shapes with trigger flags | 1.0 | Known as Volumes |
 | NxBoxShape/NxBoxShapeDescription | 1.0 |  Known as Box/BoxDescription |
 | NxCapsuleShape/NxCapsuleShapeDescription | 1.0 |  Known as Capsule/CapsuleDescription |
