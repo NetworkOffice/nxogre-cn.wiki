@@ -1,26 +1,26 @@
-h1. NxOgre 101 - Box on a Plane
+h1. NxOgre教程 101 - 平台上的盒子
 
-p. These tutorials use the Ogre3D Rendering System and Critter
+p. These tutorials use the Ogre3D Rendering System and Critter这些教程使用ogre3d渲染系统和critter
 
 h2. Migrating from PhysX
 
 This tutorial is equivalent to "Lesson 101 - Primary Shapes" provided by the PhysX SDK.
 
-h2. Introduction
+h2. 介绍
 
 101 covers the very basics of NxOgre and PhysX. In this tutorial we are going to setup NxOgre and a Scene. In that scene a box will be created, and a flat infinite plane for that cube to sit on. Then we can apply forces to that box via the keyboard.
 
-h2. Part 1 - Initialising NxOgre and PhysX.
+h2. 第一部分:初始化nxogre和Physx
 
-In any application using NxOgre you will need to initialise PhysX and NxOgre, this is both achieved by creating the NxOgre World class. This is the master class, and a singleton - so there can be only one at a time.
+在任何nxogre程序之中你会需要初始化Physx和nxogre），它们都通过创建nxogre的world类来完成。world类是主要的类和一个Singleton(单件)，并且这个Singleton有且只能有一个。
 
 @World* mWorld = World::destroyWorld();@
 
-Later on, we can destroy World (and the contents within):
+在那之后，我们就可以销毁这个world(连带着里面的内容)：
 
 @World::destroyWorld();@
 
-h2. Part 2 - Creating the Scene.
+h2. 第二部分：创建场景
 
 The Scene is the next thing to be created, they are owned by the World and there can be up to 32 of them at a time, anything in one Scene cannot interact with anything in others.
 
