@@ -6,6 +6,6 @@ NxOgre的教程基于Physx SDK里面的课程。这些教程使用Ogre3D图形�
 * [[框架简要说明|NxOgre框架说明]]
 
 |_. #|_. 描述|_. 源文件|
-|101|[[Boxes on a Plane|101]] | [[101.cpp|https://github.com/betajaen/nxogretutorials/blob/master/build/NxOgre101/101.cpp]]|
+|101|[[平台上的盒子|101]] | [[101.cpp|https://github.com/betajaen/nxogretutorials/blob/master/build/NxOgre101/101.cpp]]|
 |102|[[External Resources and Meshes|102]] | [[102.cpp|https://github.com/betajaen/nxogretutorials/blob/master/build/NxOgre102/102.cpp]]|
 |103|[[Compcund Shapes|103]] | [[103.cpp|https://github.com/betajaen/nxogretutorials/blob/master/build/NxOgre103/103.cpp]]|
