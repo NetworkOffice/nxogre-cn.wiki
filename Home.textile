@@ -1,6 +1,6 @@
 h1. NXOGRE教程（中文版）主页
 
-NXOGRE官方原版英文教程[[https://github.com/betajaen/nxogre/wiki|https://github.com/betajaen/nxogre/wiki]]
+NXOGRE英文教程[[https://github.com/betajaen/nxogre/wiki|https://github.com/betajaen/nxogre/wiki]]
 
 h2. 序言
 
