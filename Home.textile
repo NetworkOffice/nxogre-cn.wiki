@@ -32,7 +32,7 @@ h3. 在Ogre里使用NxOgre
 * [[为使用Critter准备Ogre|为使用Critter准备Ogre]]
 * [[编译Critter|编译Critter]]
 
-h2. 向导和教程
+h2. 手册和教程
 
 * [[NxOgre教程|NxOgre教程]]
 * [[术语|术语]]
