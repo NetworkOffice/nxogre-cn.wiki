@@ -60,3 +60,6 @@ h3. 版本
 * 1.6.X [[Detritus(稳定版/当前版本)|Detritus]]
 * 1.7.x [[Buggy Swires(开发版)|Buggy-Swires]]
 * 1.8.x [[Angua(计划在未来开发)|Angua]]
+
+h2. 注意事项
+* 版本
