@@ -14,4 +14,4 @@ h1. 安装physx软件开发包
 # 安装
 # 通过运行Physx的实例以便测试Physx是否能够正常运行，例如， @开始，所有程序， NVIDIA Corporation，PhysX SDK x.y.z，Samples, Executables, SampleForceField@
 
-你已经完成了Physx SDK的安装，你或许想要移动到[[创建一个环境变量|为Physx创建一个环境变量]]然后到[[从Git仓库编译NxOgre|]]
+你已经完成了Physx SDK的安装，你或许想要[[创建一个环境变量|为Physx创建一个环境变量]]然后[[从Git仓库编译NxOgre|]]
