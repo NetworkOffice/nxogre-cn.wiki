@@ -2,10 +2,6 @@ h1. NXOGRE教程（中文版）
 
 NXOGRE英文教程[[https://github.com/betajaen/nxogre/wiki|https://github.com/betajaen/nxogre/wiki]]
 
-h2. 序言
-
-[[中文版序言|]]
-
 h2. NxOgre基础知识
 
 * [[什么是NxOgre|什么是NxOgre]]
