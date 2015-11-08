@@ -1,0 +1,5 @@
+Physx、NxOgre、Critter、NxOgreTutorial以及Ogre版本的对应关系：
+
+|_. Physx|_. NxOgre|_. Critter|_. NxOgreTutorial|_. Ogre|
+|2.83~2.8.4|[[1.7.x(BuggySwires)|https://github.com/betajaen/nxogre/tree/buggyswires]]|[[1.7.x(BuggySwires)|https://github.com/betajaen/critter/tree/buggyswires]]|[[1.7.x(BuggySwires)|https://github.com/betajaen/nxogretutorials/tree/buggyswires]]|1.7.x|
+|2.8.1|[[1.6.x(detritus)|https://github.com/betajaen/nxogre/tree/detritus]]|[[1.6.x(detritus<master分支>)|https://github.com/betajaen/critter/tree/master]]|[[1.6.x(detritus<master分支>)|https://github.com/betajaen/nxogretutorials/tree/master]]|1.6.x|
