@@ -1,4 +1,4 @@
-Physx、NxOgre、Critter、NxOgreTutorial以及Ogre版本的对应关系：
+Physx、NxOgre、Critter、NxOgreTutorial以及Ogre版本的对应关系（编译时要用到）：
 
 |_. Physx|_. NxOgre|_. Critter|_. NxOgreTutorial|_. Ogre|
 |2.83~2.8.4|[[1.7.x(BuggySwires)|https://github.com/betajaen/nxogre/tree/buggyswires]]|[[1.7.x(BuggySwires)|https://github.com/betajaen/critter/tree/buggyswires]]|[[1.7.x(BuggySwires)|https://github.com/betajaen/nxogretutorials/tree/buggyswires]]|1.7.x|
