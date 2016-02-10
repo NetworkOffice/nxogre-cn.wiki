@@ -1,0 +1,16 @@
+h1. Step 1 - 创建world
+
+NxOgre基础是世界(World)，所有一切NxOgre的元素都必须都挂接到这个世界里才能运动、显示。一般调用NxOgre::World::createWorld()完成世界的创建
+createWorld()返回一个NxOgre::World类的指针，因此，一般先是定义一个NxOgre::World的指针，然后将createWorld()的结果赋给该指针。
+
+h1. Step 2 - 创建scenedescription和scene
+
+创建完world之后，就是创建scene，scene是world的可视化体现，换言之，world是基础，sc创建完world之后，就该设置我们的场景的描述了，什么是场景描述？就是规范我们所创建的场景，这个场景描述可以让我们的场景具备场景描述里面设置的属性。这时就需要SceneDescription来创建场景描述了，scenedescription可以视为描述scene的。我们通常运用以下代码创建scenedescription对象：
+NxOgre::SceneDescription scene_description;
+要设置scenedescription的属性，比方说我们要让这个scene有物理，就要设置其mGravity的属性为NxOgre::Constants::MEAN_EARTH_GRAVITY，MEAN_EARTH_GRAVITY是一个常量，代表地球的重力环境。
+
+接下来就是创建scene，scene是world的可视化体现，换言之，world是基础，scene是表现
+我们可以通过以下代码创建scene：
+NxOgre::Scene *mScene = mWorld->createScene(scenedescription)
+这里createscene有一个参数，就是我们上一步创建的场景描述scenedescription的对象
+创建scene成功之后，返回scene的指针。
