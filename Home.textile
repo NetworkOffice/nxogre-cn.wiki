@@ -33,6 +33,7 @@ h2. 手册和教程
 * [[NxOgre教程|NxOgre教程]]
 * [[术语|术语]]
 * [[使用NxOgre和Ogre设置一个新工程|使用NxOgre和Ogre设置一个新工程]]
+* [[NxOgre开发指南|NxOgre开发指南]]
 
 h2. 拓展媒体和工具
 
