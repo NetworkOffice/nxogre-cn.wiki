@@ -1,0 +1,1 @@
+NxOgre是基于Physx的一个3d物理系统(你可以理解为Physx的变体)，NxOgre编程的很多都是涉及Physx的，可以说不会Physx，你就不可能真正学会NxOgre
