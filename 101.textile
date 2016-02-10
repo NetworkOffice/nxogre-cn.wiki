@@ -35,7 +35,7 @@ p. (按：经译者亲测，在新版本的Buggy Swiress里，MEAN_EARTH_GRAVITY
 
 You'll find Descriptions throughout NxOgre, they can be used one and discarded or used many times. Descriptions automatically take on the default PhysX settings, these are given in the comment header for each member variable in a description, these are also found in the PhysX documentation.
 
-h2.第三部分 - 添加材质
+h2. 第三部分 - 添加材质
 
 p. A material defines the collision and surface properties of a object within a scene; how they bounce, slide or roll off other objects. When creating a scene, a material is automatically created for you. We call this the default material, in other words - any object given without a material will take on the default one.
 
