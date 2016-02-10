@@ -1,6 +1,6 @@
 h1. NxOgre教程 101 - 平台上的盒子
 
-p. These tutorials use the Ogre3D Rendering System and Critter这些教程使用ogre3d渲染系统和critter
+p. 这些教程使用ogre3d渲染系统和critter
 
 h2. Migrating from PhysX
 
@@ -22,9 +22,9 @@ h2. 第一部分:初始化nxogre和Physx
 
 h2. 第二部分：创建场景
 
-The Scene is the next thing to be created, they are owned by the World and there can be up to 32 of them at a time, anything in one Scene cannot interact with anything in others.
+场景(scene)是接下来要被创建的，他们基于world并且一次性可以创建32个scene，每个场景都是相互独立的，即一个场景里面的任何事物(包括力)不会影响到其他的场景。
 
-We create a Scene via a SceneDescription, then pass it to World::createScene
+我们通过一个SceneDescription来创建场景，然后把它(创建好的scenedescription对象)作为createScene的参数传进去
 
 bc. NxOgre::SceneDescription scene_description;
     scene_description.mGravity = NxOgre::SceneDescription::MEAN_EARTH_GRAVITY;
@@ -35,7 +35,7 @@ p. (按：经译者亲测，在新版本的Buggy Swiress里，MEAN_EARTH_GRAVITY
 
 You'll find Descriptions throughout NxOgre, they can be used one and discarded or used many times. Descriptions automatically take on the default PhysX settings, these are given in the comment header for each member variable in a description, these are also found in the PhysX documentation.
 
-h2. Part 3 - Adding materials.
+h2.第三部分 - 添加材质
 
 p. A material defines the collision and surface properties of a object within a scene; how they bounce, slide or roll off other objects. When creating a scene, a material is automatically created for you. We call this the default material, in other words - any object given without a material will take on the default one.
 
@@ -49,7 +49,7 @@ bc. Material* defaultMaterial = mScene->getMaterial(0);
 p. As you can see, the bounce (restitution) has been set to 0.5 of a maximum of 1.0, and both types of frictions have been given an average amount. This pretty much the most average material you can get.
 
 
-h2. Part 4 - Creating Actors in the Scene.
+h2. 第四部分 - 在场景里创建物体(Actor)
 
 p. First of all, we need a floor, or a Plane. Planes are used to stop things falling into enternity or to limit parts of your scene. All Planes are infinite in size, but can be in any direction or distance from the Scene center.
 
@@ -61,7 +61,7 @@ bc. mScene->createSceneGeometry(PlaneGeometryDescription());
 
 p. That's the plane created; the only argument is the ShapeDescription to describe the plane. Which uses the default up direction. The other arguments use the default SceneCenter and the default RigidBodyDescription which is perfect for the planes needs.
 
-h2. Part 5 - Visualisation
+h2. 第五部分 - 显示
 
 p. Next we need our Actor; we will be attaching a box to it to give it a physical presence. All Actors (and SceneGeometries) must have at least one type of shape attached to them. The next step is to decide how we want it to appear on the screen. You may of noticed I haven't given any visual identification to the plane on how it should be rendered on the screen. There is a good reason for this.
 
@@ -76,7 +76,7 @@ bc. mRenderSystem = new Critter::RenderSystem(mScene, mSceneMgr);
 p. mScene is our Scene we have created, and mSceneMgr is the Ogre SceneManager we want to use. We can delete the 
    RenderSystem later on via @delete mRenderSystem@. Remember it owns the Bodies, so they will be destroyed too.
 
-h2. Part 6 - Bodies
+h2. 第六部分 - 刚体
 
 p. Now, let's create our visualised Actor - a Body. The rendersystem is responsible for visualisation so we create
    it through that way, later on when we don't need the Body - the rendersystem is responsible for deleting it.
@@ -99,7 +99,7 @@ p. There are four createBody functions, and this type used it one of two of the 
 
 p. You'll find quite a few helper functions like this in NxOgre, as your new to it now. You should use them.
 
-h2. Part 7 - Making it go!
+h2. 第七部分 - 运行
 
 p. We've done nearly all of it now. Created the World, Scene, Ground Plane, RenderSystem and our Body. We need to
    make it go - make the body fall on to the ground.
@@ -122,7 +122,7 @@ bc.. bool frameRenderingQueued(const FrameEvent& evt)
 p. This injection of time will trickle down through the main classes and other classes you haven't heard of yet.
    Bodies are one of these classes, and will automatically update when needed. 
 
-h2. Part 8 - Adding forces.
+h2. 第八部分 - 添加作用力
 
 p. Finally, to add forces (measured in newtons), we use the addForce function which is inherited from Actor.
 
