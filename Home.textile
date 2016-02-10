@@ -30,7 +30,7 @@ h3. 在Ogre里使用NxOgre
 
 h2. 手册和教程
 
-* [[NxOgre实例解析|NxOgre实例解析]]
+* <官方教程>[[NxOgre实例解析|NxOgre实例解析]]
 * [[术语|术语]]
 * [[使用NxOgre和Ogre设置一个新工程|使用NxOgre和Ogre设置一个新工程]]
 * [[NxOgre开发指南|NxOgre开发指南]]
