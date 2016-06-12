@@ -53,11 +53,11 @@ h2. 开发
 
 h3. 版本
 
-* 1.0.X [[Bleeding(不推荐)|Bleeding]]
-* 1.5.X [[Bloody Mess(不推荐)|Bloody-Mess]]
-* 1.6.X [[Detritus(稳定版/当前版本)|Detritus]]
-* 1.7.x [[Buggy Swires(开发版)|Buggy-Swires]]
-* 1.8.x [[Angua(计划在未来开发)|Angua]]
+* 1.0.X [[Bleeding<不推荐>|Bleeding]]
+* 1.5.X [[Bloody Mess(该死的烂摊子)<不推荐>|Bloody-Mess]]
+* 1.6.X [[Detritus(破碎)<稳定版/当前版本>|Detritus]]
+* 1.7.x [[Buggy Swires<开发版>|Buggy-Swires]]
+* 1.8.x [[Angua<计划在未来开发>|Angua]]
 
 h2. 注意事项
 * [[编译时的版本匹配|编译时的版本匹配]]
